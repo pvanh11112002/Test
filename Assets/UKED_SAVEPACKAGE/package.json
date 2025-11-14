@@ -1,0 +1,11 @@
+{
+  "name": "com.uked.datamanager",
+  "version": "1.0.0",
+  "displayName": "My Save Data Manager",
+  "description": "Một package có thể tái sử dụng để quản lý việc lưu và tải dữ liệu game, hỗ trợ cả runtime và editor.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Your Name",
+    "url": "https://github.com/your-github-username"
+  }
+}
